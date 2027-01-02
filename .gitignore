@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+workspace/
+frontend/node_modules/
+frontend/dist/
+whisper-large-v3-afar-final/

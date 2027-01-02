@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+yt-dlp
+torch
+transformers>=4.45,<5
+peft
+soundfile
+numpy
+pyarrow
+datasets
+huggingface_hub
+python-multipart
